@@ -1,0 +1,24 @@
+{
+  "orderId": "ORD-12345",
+  "customer": {
+    "id": 42,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com"
+  },
+  "items": [
+    {
+      "sku": "A100",
+      "name": "Wireless Mouse",
+      "quantity": 2,
+      "price": 25.50
+    },
+    {
+      "sku": "B200",
+      "name": "Mechanical Keyboard",
+      "quantity": 1,
+      "price": 85.00
+    }
+  ],
+  "total": 136.00,
+  "status": "Processing"
+}
