@@ -200,4 +200,4 @@ public class SmartRegionTests
 
 ---
 
-Would you like me to also **generate the `Program.cs` demo** so you can run it immediately after cloning the repo, or just keep the README self-contained?
+
